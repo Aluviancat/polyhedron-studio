@@ -1,0 +1,32 @@
+# Python
+server/.venv/
+**/__pycache__/
+**/.pytest_cache/
+*.py[cod]
+
+# Node and build output
+web/node_modules/
+web/dist/
+.pnpm-store/
+
+# Runtime data
+data/*.db
+data/*.db-*
+data/images/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Logs, process state, and OS metadata
+*.log
+*.pid
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Agent and browser state
+.omo/
+.playwright-mcp/
+.codegraph

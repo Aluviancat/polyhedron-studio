@@ -1,0 +1,8 @@
+# Polyhedron Studio backend dependencies
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9   # 文件上传（图片导入）
+numpy>=1.26
+opencv-python-headless>=4.9
+pytest
+httpx>=0.27   # fastapi.testclient.TestClient（polyhedron/tests/test_api.py 需要）
